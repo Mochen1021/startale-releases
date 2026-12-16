@@ -1,0 +1,11 @@
+{
+    "version":  "9.18.0",
+    "versionCode":  132,
+    "headline":  "GitHub 自动版本推送 \u0026 一键镜像加速直装上线（附「明天再提醒我」温和弹窗）",
+    "notes":  "• 自动检查 GitHub Release 新版本（多加速镜像轮询，免翻墙可用）\n• 拒绝强制升级：发现新版可点「明天再提醒我」(24h) 或「跳过此版」\n• App 内进度条直连下载 + 原生安全调起安装，100% 保留本地存档与角色卡",
+    "publishedAt":  "2026-12-16",
+    "apkName":  "StarTale-v9.18.0.apk",
+    "sizeBytes":  11110487,
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.18.0/StarTale-v9.18.0.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.18.0"
+}
