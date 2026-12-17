@@ -1,11 +1,11 @@
 {
-    "version":  "9.19.0",
-    "versionCode":  136,
-    "headline":  "Raymond 等富语义 XML 卡片原生适配 + 双语无括号异色标注 + 切换角色自动隔离隐藏专属资产 + 纯剧情净字数统计",
-    "notes":  "• 原生渲染 \u003cStatus Bar\u003e/\u003cray-*\u003e/\u003cjianbao\u003e/\u003cDAILY_NOTE\u003e/\u003cSTATUS\u003e 卡片与 [RETURN_BTN] 返回按钮\\n• 外语对白+中文翻译改用双色高亮标注（不再显示杂乱括号）\\n• 切换角色自动关闭旧角色专属世界书与预设，非当前角色专属项在剧场列表自动隐藏\\n• 剧情字数严格按「纯剧情净字数」要求 AI 并在回合顶部显示实时计数",
-    "publishedAt":  "2026-12-17",
-    "apkName":  "StarTale-v9.19.0.apk",
-    "sizeBytes":  11130967,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.19.0/StarTale-v9.19.0.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.19.0"
+    "version":  "9.20.0",
+    "versionCode":  137,
+    "headline":  "全新「仿真苹果远程屏幕镜像」偷窥重磅上线（人设壁纸 + 多端信息流 + 反察觉踢出与彩蛋）+ 小手机全面底层加固修复",
+    "notes":  "• 仿真 Apple iOS 远程屏幕镜像偷窥上线：灵动岛、信息（你+同群角色+按人设缩放的NPC）、备忘录、Safari、提醒事项\n• 首次连接自动按人设生成极简壁纸（无生图API则默认纯白），支持上传/AI重绘/恢复默认白\n• 冷却到达自动同步 + 频繁强刷警告/踢出4分钟 + 极低概率聊天吐槽手机卡顿发热掉电彩蛋\n• 全面完成 Astra 联合巡检修复（纯动作消息、Reroll 隔离、钱袋校验、群聊防错位、小应用防串角等）",
+    "publishedAt":  "2026-12-18",
+    "apkName":  "StarTale-v9.20.0.apk",
+    "sizeBytes":  11241559,
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.20.0/StarTale-v9.20.0.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.20.0"
 }
