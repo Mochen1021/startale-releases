@@ -1,11 +1,11 @@
 {
-    "version":  "9.18.1",
-    "versionCode":  133,
-    "headline":  "小手机酒馆人设脱敏留魂 + 多世界线分开发好友申请 + 3D 软糖罐丝滑帧率重写",
-    "notes":  "• 新增多世界线角色卡「分线发送好友申请」弹窗，各世界线独立加好友且世界书互不串台\\n• 升级小手机人设与世界书防屏蔽净化，精准剥离色情解剖/状态栏协议同时完整保留性格\\n• 终结安全拒答误触发「续写被截断 JSON」死循环，支持静默脱敏自愈重试\\n• 重写 3D 软糖罐渲染链路（单通道玻璃+共享材质池+消阻尼循环），告别滑屏掉帧卡顿",
+    "version":  "9.18.2",
+    "versionCode":  134,
+    "headline":  "小手机完整保留 NSFW 塑造 \u0026 随卡正则自动关闭不挂载 + 首轮拒答再自动去敏重发",
+    "notes":  "• 完整保留角色卡 NSFW 性格塑造与全部世界线，只清理状态栏/字数协议\\n• 随卡正则导入小手机默认自动关闭不挂载，仅作归档备选\\n• 改为「首轮全量发送，仅在触发安全拦截时自动去敏重发」\\n• 包含 3D 软糖罐单通道玻璃重构，大幅消除安卓端旋转卡顿",
     "publishedAt":  "2026-12-17",
-    "apkName":  "StarTale-v9.18.1.apk",
+    "apkName":  "StarTale-v9.18.2.apk",
     "sizeBytes":  11122775,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.18.1/StarTale-v9.18.1.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.18.1"
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.18.2/StarTale-v9.18.2.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.18.2"
 }
