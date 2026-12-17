@@ -1,11 +1,11 @@
 {
-    "version":  "9.18.2",
-    "versionCode":  134,
-    "headline":  "小手机完整保留 NSFW 塑造 \u0026 随卡正则自动关闭不挂载 + 首轮拒答再自动去敏重发",
-    "notes":  "• 完整保留角色卡 NSFW 性格塑造与全部世界线，只清理状态栏/字数协议\\n• 随卡正则导入小手机默认自动关闭不挂载，仅作归档备选\\n• 改为「首轮全量发送，仅在触发安全拦截时自动去敏重发」\\n• 包含 3D 软糖罐单通道玻璃重构，大幅消除安卓端旋转卡顿",
+    "version":  "9.18.3",
+    "versionCode":  135,
+    "headline":  "修复自动/手动检查更新命中 CDN 旧缓存导致一直提示「已是最新版本」的问题",
+    "notes":  "• 移除更新检查首位 CDN 强缓存节点，优先直连实时代理与 Release API\\n• 完整保留角色 NSFW 性格塑造与全部世界线（首轮被拦截再自动去敏重发）\\n• 随卡正则导入小手机自动关闭不挂载；3D 软糖罐流畅度大幅优化",
     "publishedAt":  "2026-12-17",
-    "apkName":  "StarTale-v9.18.2.apk",
+    "apkName":  "StarTale-v9.18.3.apk",
     "sizeBytes":  11122775,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.18.2/StarTale-v9.18.2.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.18.2"
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.18.3/StarTale-v9.18.3.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.18.3"
 }
