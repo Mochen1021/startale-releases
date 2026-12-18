@@ -1,11 +1,11 @@
 {
-    "version":  "9.21.2",
-    "versionCode":  141,
-    "headline":  "全新「角色关系网与世界观分区」全链路防串台 + 小事支持一键删除连同卡片 + 偷窥已显影照片持久留存与多小时防雷同冷却",
-    "notes":  "• 新增「角色关系网与世界观分区」（SVG 星图连线、AI 一键梳理同世界关系、严格按面具/世界观隔离）\n• 「和你有关的小事」彻底封堵跨面具/异世界偶遇，支持在列表与详情页一键删除并同步清除聊天卡片\n• 修复偷窥已显影照片刷新/重开丢失问题；刷新冷却拉长至 1.5~10 小时且历史画面防雷同",
+    "version":  "9.21.3",
+    "versionCode":  142,
+    "headline":  "彻底修复发消息后切页面或息屏卡在「已送达」不回复（延迟崩坏+切页防抖+原生后台HTTP+自愈补发）",
+    "notes":  "- 修复「发消息后切页面或息屏不触发回复/卡在已送达」全链路：修复默认拟真延迟模式下 scopedTasks.set 缺失与 finalFailedHint 未声明导致的静默崩溃，以及退出聊天页后 pauseWhileTyping 误判卡死的问题\n- 切页面/息屏立即冲刷未满 2 秒的发送防抖定时器直接发起请求，后台/其他页面自动跳过 1.4 秒伪打字动画直接投递并弹横幅/系统通知\n- Android 原生层新增 postJsonAsync 后台网络通道、短时 WakeLock/WifiLock 与单次 AlarmManager 唤醒，绕过 WebView 息屏后的网络冻结\n- 未回复消息与已生成待投递回复跨重启持久化；若息屏极端断网，亮屏/恢复网络/进入聊天时自动自愈补发，不永久标红卡死",
     "publishedAt":  "2026-12-18",
-    "apkName":  "StarTale-v9.21.2.apk",
-    "sizeBytes":  11278423,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.2/StarTale-v9.21.2.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.2"
+    "apkName":  "StarTale-v9.21.3.apk",
+    "sizeBytes":  11294807,
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.3/StarTale-v9.21.3.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.3"
 }
