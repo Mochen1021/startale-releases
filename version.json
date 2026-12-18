@@ -1,11 +1,11 @@
 {
-    "version":  "9.20.1",
-    "versionCode":  138,
-    "headline":  "修复偷窥「信息」用户聊天窗 AI 幻觉回复不同步问题 + 固定通讯录记忆延续防重复造同类 NPC",
-    "notes":  "• 与你聊天窗改为 100% 真实聊天记录实时同步，彻底禁止 AI 伪造已发送回复（仅支持未发出 [草稿]）\n• 刷新偷窥自动携带已有手机通讯录记忆，新增同职能槽位硬查重，防止「两个同桌/两个便利店」重复冒出",
+    "version":  "9.21.0",
+    "versionCode":  139,
+    "headline":  "仿真苹果偷窥手机扩容 4 大原生 App：📸 照片(聊天珍藏零生图) · 🎵 Apple Music · 🛍️ 购物与快递 · ⏳ 日程一致屏幕使用时间",
+    "notes":  "• 📸 照片：真实相簿+纯前端聊天珍藏截图（绝不生图）+生活画面草稿\n• 🎵 Apple Music：桌面在听微件+单曲循环次数+私藏歌单与歌词\n• 🛍️ 购物袋：派送订单与加购心意清单\n• ⏳ 屏幕使用时间：与 24 小时日程及真实已过时间物理对齐",
     "publishedAt":  "2026-12-18",
-    "apkName":  "StarTale-v9.20.1.apk",
-    "sizeBytes":  11245655,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.20.1/StarTale-v9.20.1.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.20.1"
+    "apkName":  "StarTale-v9.21.0.apk",
+    "sizeBytes":  11257943,
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.0/StarTale-v9.21.0.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.0"
 }
