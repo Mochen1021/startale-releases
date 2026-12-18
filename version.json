@@ -1,11 +1,11 @@
 {
-    "version":  "9.20.0",
-    "versionCode":  137,
-    "headline":  "全新「仿真苹果远程屏幕镜像」偷窥重磅上线（人设壁纸 + 多端信息流 + 反察觉踢出与彩蛋）+ 小手机全面底层加固修复",
-    "notes":  "• 仿真 Apple iOS 远程屏幕镜像偷窥上线：灵动岛、信息（你+同群角色+按人设缩放的NPC）、备忘录、Safari、提醒事项\n• 首次连接自动按人设生成极简壁纸（无生图API则默认纯白），支持上传/AI重绘/恢复默认白\n• 冷却到达自动同步 + 频繁强刷警告/踢出4分钟 + 极低概率聊天吐槽手机卡顿发热掉电彩蛋\n• 全面完成 Astra 联合巡检修复（纯动作消息、Reroll 隔离、钱袋校验、群聊防错位、小应用防串角等）",
+    "version":  "9.20.1",
+    "versionCode":  138,
+    "headline":  "修复偷窥「信息」用户聊天窗 AI 幻觉回复不同步问题 + 固定通讯录记忆延续防重复造同类 NPC",
+    "notes":  "• 与你聊天窗改为 100% 真实聊天记录实时同步，彻底禁止 AI 伪造已发送回复（仅支持未发出 [草稿]）\n• 刷新偷窥自动携带已有手机通讯录记忆，新增同职能槽位硬查重，防止「两个同桌/两个便利店」重复冒出",
     "publishedAt":  "2026-12-18",
-    "apkName":  "StarTale-v9.20.0.apk",
-    "sizeBytes":  11241559,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.20.0/StarTale-v9.20.0.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.20.0"
+    "apkName":  "StarTale-v9.20.1.apk",
+    "sizeBytes":  11245655,
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.20.1/StarTale-v9.20.1.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.20.1"
 }
