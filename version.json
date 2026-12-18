@@ -1,11 +1,11 @@
 {
-    "version":  "9.21.0",
-    "versionCode":  139,
-    "headline":  "仿真苹果偷窥手机扩容 4 大原生 App：📸 照片(聊天珍藏零生图) · 🎵 Apple Music · 🛍️ 购物与快递 · ⏳ 日程一致屏幕使用时间",
-    "notes":  "• 📸 照片：真实相簿+纯前端聊天珍藏截图（绝不生图）+生活画面草稿\n• 🎵 Apple Music：桌面在听微件+单曲循环次数+私藏歌单与歌词\n• 🛍️ 购物袋：派送订单与加购心意清单\n• ⏳ 屏幕使用时间：与 24 小时日程及真实已过时间物理对齐",
+    "version":  "9.21.1",
+    "versionCode":  140,
+    "headline":  "彻底隔离系统 BOT 不发朋友圈/不写手札/不混入小程序 + 朋友圈重塑真人发圈口吻（拒绝模板感悟与 AI 鸡汤腔）",
+    "notes":  "• 彻底隔离系统 BOT：永不发朋友圈、不写手札、不混入角色玩法/小程序/书架，BOT 界面只保留纯净助手功能\n• 朋友圈真人感重构：8 类随机体裁（极短吐槽/吃喝/半句话等），严禁散文套话与强行感悟，跨好友防撞梗\n• 评论区改为 3~26 字熟人口语短评，拒绝端腔客套",
     "publishedAt":  "2026-12-18",
-    "apkName":  "StarTale-v9.21.0.apk",
+    "apkName":  "StarTale-v9.21.1.apk",
     "sizeBytes":  11257943,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.0/StarTale-v9.21.0.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.0"
+    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.1/StarTale-v9.21.1.apk",
+    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.1"
 }
