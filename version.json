@@ -1,11 +1,11 @@
 {
-    "version": "9.21.5",
-    "versionCode": 144,
-    "headline": "作息表（支持凌晨晚睡）+ 预生成定时主动提醒 + MCP 防幻觉 + 分角色朋友圈与屏蔽",
-    "notes": "- 新增「我的作息与日程表（1-A + AI 一键生成）」：按面具隔离配置起床/晚睡时间（支持 01:00 等凌晨晚睡），解除 sleepTargetHour 20~23 点钳位与跨零点催睡误判\n- 修复 reality 与 proactive 标签覆盖导致的次日白天主动消息熔断，并增加每晚最多催睡次数上限与本地自然日统计\n- 新增定时主动提醒（2-B 预生成 + 原生 AlarmManager 离线兜底通知 + 2-C 到点在线润色），断网/被杀进程也可准时通知并在进入 App 时补落盘\n- 修复 MCP 现实感知误判流量/小红书：Android 原生改用 NetworkCapabilities 与 UsageEvents 实时事件（3 分钟新鲜度 + 锁屏清零 + 严禁脑补红线）\n- 新增分角色朋友圈频率、配图概率设置与「直接屏蔽 Ta 的朋友圈」开关",
+    "version": "9.21.6",
+    "versionCode": 145,
+    "headline": "精确天文节气与农历 + 考试/放假联网核查 + 防瞎编事实红线 + 对话跨天时间线 + 群聊/朋友圈对齐",
+    "notes": "- 修复冬至等 24 节气与农历节日误报 Bug：移除写死的 12-21/12-22 冬至与 ±1 天模糊匹配，改为精确天文节气公式（1900–2099）+ 原生农历历法，补齐除夕/春节/元宵/端午/七夕/中秋/重阳/腊八，明确区分今天与明天才交节的冬至\n- 新增浮动考试（四六级/考研/高考/教资/国考等）与放假调休自动带年份国内免梯联网核查，并升级全局「事实诚实红线」严禁在未确认时编造具体日期\n- 新增单聊与群聊跨天/长间隔对话时间线锚点，防止角色把几天前的对话混作“刚才”\n- 群聊、朋友圈与评论区全链路同步事实红线与精准历法校准",
     "publishedAt": "2026-12-21",
-    "apkName": "StarTale-v9.21.5.apk",
-    "sizeBytes": 11368535,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.5/StarTale-v9.21.5.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.5"
+    "apkName": "StarTale-v9.21.6.apk",
+    "sizeBytes": 11376727,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.6/StarTale-v9.21.6.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.6"
 }
