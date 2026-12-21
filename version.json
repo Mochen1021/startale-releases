@@ -1,11 +1,11 @@
 {
-    "version": "9.21.4",
-    "versionCode": 143,
-    "headline": "彻底解决切出 App/锁屏后几小时不回复直到点开才回（原生回复守护+睡眠醒来补回+渐进重连）",
-    "notes": "- 发送瞬间自动拉起原生临时前台回复守护（KeepAliveService + WakeLock/WifiLock），防止切往淘宝等应用或息屏后被国产系统直接冻结进程和断网；投递完成自动退出守护\n- 将 pendingReplyTargets 纳入原生唤醒时钟与 6 次渐进退避重连，并补齐原生 HTTP 回调落盘持锁保护\n- 修复夜间熟睡拦截不再永久丢消息（对方醒来后自动补回），兼容英文网络报错与 429/5xx 自动重试，超期未回会话在聊天顶栏提供「点此立即拉取」入口",
+    "version": "9.21.5",
+    "versionCode": 144,
+    "headline": "作息表（支持凌晨晚睡）+ 预生成定时主动提醒 + MCP 防幻觉 + 分角色朋友圈与屏蔽",
+    "notes": "- 新增「我的作息与日程表（1-A + AI 一键生成）」：按面具隔离配置起床/晚睡时间（支持 01:00 等凌晨晚睡），解除 sleepTargetHour 20~23 点钳位与跨零点催睡误判\n- 修复 reality 与 proactive 标签覆盖导致的次日白天主动消息熔断，并增加每晚最多催睡次数上限与本地自然日统计\n- 新增定时主动提醒（2-B 预生成 + 原生 AlarmManager 离线兜底通知 + 2-C 到点在线润色），断网/被杀进程也可准时通知并在进入 App 时补落盘\n- 修复 MCP 现实感知误判流量/小红书：Android 原生改用 NetworkCapabilities 与 UsageEvents 实时事件（3 分钟新鲜度 + 锁屏清零 + 严禁脑补红线）\n- 新增分角色朋友圈频率、配图概率设置与「直接屏蔽 Ta 的朋友圈」开关",
     "publishedAt": "2026-12-21",
-    "apkName": "StarTale-v9.21.4.apk",
-    "sizeBytes": 11348055,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.4/StarTale-v9.21.4.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.4"
+    "apkName": "StarTale-v9.21.5.apk",
+    "sizeBytes": 11368535,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.5/StarTale-v9.21.5.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.5"
 }
