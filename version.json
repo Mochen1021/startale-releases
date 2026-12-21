@@ -1,11 +1,11 @@
 {
-    "version":  "9.21.3",
-    "versionCode":  142,
-    "headline":  "彻底修复发消息后切页面或息屏卡在「已送达」不回复（延迟崩坏+切页防抖+原生后台HTTP+自愈补发）",
-    "notes":  "- 修复「发消息后切页面或息屏不触发回复/卡在已送达」全链路：修复默认拟真延迟模式下 scopedTasks.set 缺失与 finalFailedHint 未声明导致的静默崩溃，以及退出聊天页后 pauseWhileTyping 误判卡死的问题\n- 切页面/息屏立即冲刷未满 2 秒的发送防抖定时器直接发起请求，后台/其他页面自动跳过 1.4 秒伪打字动画直接投递并弹横幅/系统通知\n- Android 原生层新增 postJsonAsync 后台网络通道、短时 WakeLock/WifiLock 与单次 AlarmManager 唤醒，绕过 WebView 息屏后的网络冻结\n- 未回复消息与已生成待投递回复跨重启持久化；若息屏极端断网，亮屏/恢复网络/进入聊天时自动自愈补发，不永久标红卡死",
-    "publishedAt":  "2026-12-18",
-    "apkName":  "StarTale-v9.21.3.apk",
-    "sizeBytes":  11294807,
-    "downloadUrl":  "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.3/StarTale-v9.21.3.apk",
-    "htmlUrl":  "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.3"
+    "version": "9.21.4",
+    "versionCode": 143,
+    "headline": "彻底解决切出 App/锁屏后几小时不回复直到点开才回（原生回复守护+睡眠醒来补回+渐进重连）",
+    "notes": "- 发送瞬间自动拉起原生临时前台回复守护（KeepAliveService + WakeLock/WifiLock），防止切往淘宝等应用或息屏后被国产系统直接冻结进程和断网；投递完成自动退出守护\n- 将 pendingReplyTargets 纳入原生唤醒时钟与 6 次渐进退避重连，并补齐原生 HTTP 回调落盘持锁保护\n- 修复夜间熟睡拦截不再永久丢消息（对方醒来后自动补回），兼容英文网络报错与 429/5xx 自动重试，超期未回会话在聊天顶栏提供「点此立即拉取」入口",
+    "publishedAt": "2026-12-21",
+    "apkName": "StarTale-v9.21.4.apk",
+    "sizeBytes": 11348055,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.4/StarTale-v9.21.4.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.4"
 }
