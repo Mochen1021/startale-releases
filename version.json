@@ -1,11 +1,11 @@
 {
-    "version": "9.21.7",
-    "versionCode": 146,
-    "headline": "修复事件/约会回溯、重骰与切分支后小手机仍记得已回退剧情的状态泄露问题",
-    "notes": "- 修复事件/约会剧场「回退到此幕」、重骰本幕及切换分支后小手机聊天仍记得被回溯剧情的跨端状态泄露问题\n- 每幕保存增量记忆表、全局纪念日、情绪好感、地点与摘要快照，回退时精准撤销并清理期间新增的小手机自动消息/聊天与小记\n- 「重骰本幕」「开/切分支」「编辑正文」同步接入分支状态隔离，不同分支切换时小手机记忆保持一致",
+    "version": "9.21.8",
+    "versionCode": 147,
+    "headline": "小手机/文游操作后记忆与变量全面同步，私人手札支持重写本页及修复一段一页排版",
+    "notes": "- 小手机回复编辑/删除/重生成/回溯全链路清理关联快捷记忆、记忆表、全局纪念日与情绪状态，彻底隔离重生成影子写入并在摘要失效后自动后台重建\n- 文游与酒馆剧场每回合及 Swipe/分支保存记忆摘要、状态栏与酒馆助手变量快照；正文改写、切换版本、重骰、回退与分叉均精准同步\n- 私人手札新增页脚「↻ 重写此页」功能（保留日期/批注与聊天卡同步替换），撕掉手札彻底清理聊天窗纪念卡片与关联记忆，并修复「一段一页」碎片化排版",
     "publishedAt": "2026-12-22",
-    "apkName": "StarTale-v9.21.7.apk",
-    "sizeBytes": 11380823,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.7/StarTale-v9.21.7.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.7"
+    "apkName": "StarTale-v9.21.8.apk",
+    "sizeBytes": 11389015,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.8/StarTale-v9.21.8.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.8"
 }
