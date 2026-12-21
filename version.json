@@ -1,11 +1,11 @@
 {
-    "version": "9.21.6",
-    "versionCode": 145,
-    "headline": "精确天文节气与农历 + 考试/放假联网核查 + 防瞎编事实红线 + 对话跨天时间线 + 群聊/朋友圈对齐",
-    "notes": "- 修复冬至等 24 节气与农历节日误报 Bug：移除写死的 12-21/12-22 冬至与 ±1 天模糊匹配，改为精确天文节气公式（1900–2099）+ 原生农历历法，补齐除夕/春节/元宵/端午/七夕/中秋/重阳/腊八，明确区分今天与明天才交节的冬至\n- 新增浮动考试（四六级/考研/高考/教资/国考等）与放假调休自动带年份国内免梯联网核查，并升级全局「事实诚实红线」严禁在未确认时编造具体日期\n- 新增单聊与群聊跨天/长间隔对话时间线锚点，防止角色把几天前的对话混作“刚才”\n- 群聊、朋友圈与评论区全链路同步事实红线与精准历法校准",
-    "publishedAt": "2026-12-21",
-    "apkName": "StarTale-v9.21.6.apk",
-    "sizeBytes": 11376727,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.6/StarTale-v9.21.6.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.6"
+    "version": "9.21.7",
+    "versionCode": 146,
+    "headline": "修复事件/约会回溯、重骰与切分支后小手机仍记得已回退剧情的状态泄露问题",
+    "notes": "- 修复事件/约会剧场「回退到此幕」、重骰本幕及切换分支后小手机聊天仍记得被回溯剧情的跨端状态泄露问题\n- 每幕保存增量记忆表、全局纪念日、情绪好感、地点与摘要快照，回退时精准撤销并清理期间新增的小手机自动消息/聊天与小记\n- 「重骰本幕」「开/切分支」「编辑正文」同步接入分支状态隔离，不同分支切换时小手机记忆保持一致",
+    "publishedAt": "2026-12-22",
+    "apkName": "StarTale-v9.21.7.apk",
+    "sizeBytes": 11380823,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.7/StarTale-v9.21.7.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.7"
 }
