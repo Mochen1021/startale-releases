@@ -1,11 +1,11 @@
 {
-    "version": "9.21.9",
-    "versionCode": 148,
-    "headline": "小手机系统 BOT 实时自动同步最新版本更新日志、全功能说明与结构化记忆/手札/文游进度",
-    "notes": "- 小手机系统 BOT 彻底打通「APP_RELEASE_NOTES 版本更新日志 + 全功能知识库 + 完整记忆」实时自动同步\n- 全功能说明书升级至 v9.21.9 完整操作路径，并自动携带近 6 个版本更新日志，后续每次发版系统 BOT 均可自动获知新功能\n- 系统 BOT 聚焦角色档案补齐 charStatus 状态栏、memoryTable 结构化记忆表、近期私人手札页、重要纪念日与当前文游/酒馆剧场存档进度",
+    "version": "9.22.0",
+    "versionCode": 149,
+    "headline": "全新「语音原声 + 全文 + 剧场/约会」统一收藏夹 & 安装包极限瘦身 + 全站本地字体导入管理",
+    "notes": "- 全新「语音原声 + 全文 + 剧场/约会」统一收藏夹：支持收藏语音（原声存入 IndexedDB、未播放角色语音支持收藏夹按需合成回存）、放开 300 字截断限制、文游与约会剧场新增「⭐ 收藏」入口，支持分类/角色/关键词筛选、复制导出与删除联清音频\n- 全站「🔤 本地字体管理」上线：支持导入本地 .ttf/.otf/.woff/.woff2 离线字体并分别指定应用于全局界面、文游/约会正文与私人手札默认（首页外观、小手机外观与通知、手札样式三入口可达）\n- 安装包极限瘦身：移除 3 套约 15.5MB 内置静态大字体，APK 体积大幅减重超 85%，下载与分发速度飞跃提升",
     "publishedAt": "2026-12-23",
-    "apkName": "StarTale-v9.21.9.apk",
-    "sizeBytes": 11393111,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.9/StarTale-v9.21.9.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.9"
+    "apkName": "StarTale-v9.22.0.apk",
+    "sizeBytes": 1767285,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.22.0/StarTale-v9.22.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.22.0"
 }
