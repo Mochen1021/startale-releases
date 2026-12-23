@@ -1,11 +1,11 @@
 {
-    "version": "9.26.0",
-    "versionCode": 153,
-    "headline": "「📨 跨渠道来信 / 拦截箱（方案 1）」：拉黑后按人设触发短信、0.01 元真实入账转账附言、小红本私信与陌生验证",
-    "notes": "- 「📨 跨渠道来信 / 拦截箱（方案 1）」上线：主动拉黑角色后主聊天零分裂，后台定时与手动感应均按角色人设触发 4 类跨渠道来信（📱 系统短信、💸 0.01~5.20 元转账附言、📕 小红本私信、👤 陌生小号好友验证），高冷克制型则会按性格忍住不打扰\n- 💸 转账附言支持一键「收下存入零钱」（真实入账小手机零钱账单，防重复领取）或「退回」；每条来信支持「简短回一句」（不解封即可收到角色短反应）、「屏蔽此渠道 / 全部静音」、「先不理」与「一键移出黑名单回主聊天」\n- 🧠 移出黑名单回主聊天时自动把拉黑期间的跨渠道来信、转账收退与简短回复汇总注入上下文，角色自然衔接绝不失忆；同步更新系统 BOT 知识库",
+    "version": "9.27.0",
+    "versionCode": 154,
+    "headline": "修复软糖药效升级消失 + 全站去冗余与搜索合一 + 跨渠道惊喜触发 + Phase 3 视觉收官",
+    "notes": "- 🍬 彻底修复软糖药效倒计时升级/重启消失 Bug：修正 social_play_engine 本地存储读写，药效倒计时/图鉴/勇气/吧台状态永久持久化并纳入全量备份恢复\n- 🔎 聊天列表搜索框合一（移除多余外挂「搜记录」按钮），全站清理冗余括号解说与说明书式废话\n- 📨 跨渠道来信改回「零预告惊喜感」：平时完全隐身，去掉手动感应按钮，仅真正收到角色跨渠道来信时自然浮现\n- ✨ 合入「星图纪事 v9 · Phase 3」收官 5 大模块视觉精修（钱包/大小号/表情包、朋友圈/名片/聊天详情、文游酒馆工坊、API/作息/纪念日配置舱、跨渠道票据精雕）",
     "publishedAt": "2026-12-24",
-    "apkName": "StarTale-v9.26.0.apk",
-    "sizeBytes": 1820533,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.26.0/StarTale-v9.26.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.26.0"
+    "apkName": "StarTale-v9.27.0.apk",
+    "sizeBytes": 1824629,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.27.0/StarTale-v9.27.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.27.0"
 }
