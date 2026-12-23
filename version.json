@@ -1,11 +1,11 @@
 {
-    "version": "9.21.8",
-    "versionCode": 147,
-    "headline": "小手机/文游操作后记忆与变量全面同步，私人手札支持重写本页及修复一段一页排版",
-    "notes": "- 小手机回复编辑/删除/重生成/回溯全链路清理关联快捷记忆、记忆表、全局纪念日与情绪状态，彻底隔离重生成影子写入并在摘要失效后自动后台重建\n- 文游与酒馆剧场每回合及 Swipe/分支保存记忆摘要、状态栏与酒馆助手变量快照；正文改写、切换版本、重骰、回退与分叉均精准同步\n- 私人手札新增页脚「↻ 重写此页」功能（保留日期/批注与聊天卡同步替换），撕掉手札彻底清理聊天窗纪念卡片与关联记忆，并修复「一段一页」碎片化排版",
-    "publishedAt": "2026-12-22",
-    "apkName": "StarTale-v9.21.8.apk",
-    "sizeBytes": 11389015,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.8/StarTale-v9.21.8.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.8"
+    "version": "9.21.9",
+    "versionCode": 148,
+    "headline": "小手机系统 BOT 实时自动同步最新版本更新日志、全功能说明与结构化记忆/手札/文游进度",
+    "notes": "- 小手机系统 BOT 彻底打通「APP_RELEASE_NOTES 版本更新日志 + 全功能知识库 + 完整记忆」实时自动同步\n- 全功能说明书升级至 v9.21.9 完整操作路径，并自动携带近 6 个版本更新日志，后续每次发版系统 BOT 均可自动获知新功能\n- 系统 BOT 聚焦角色档案补齐 charStatus 状态栏、memoryTable 结构化记忆表、近期私人手札页、重要纪念日与当前文游/酒馆剧场存档进度",
+    "publishedAt": "2026-12-23",
+    "apkName": "StarTale-v9.21.9.apk",
+    "sizeBytes": 11393111,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.21.9/StarTale-v9.21.9.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.21.9"
 }
