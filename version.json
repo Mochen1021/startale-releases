@@ -1,11 +1,11 @@
 {
-    "version": "9.23.0",
-    "versionCode": 150,
-    "headline": "「星图纪事 v9」全站视觉改版收官：Step 4 典藏邮品/年鉴纪念卡/心声劝睡 + Step 5 精装手札与三主题壁纸巡检",
-    "notes": "- 「星图纪事 Celestial Almanac v9」全站视觉改版 Step 1~5 全部收官上线！\n- Step 4 小手机典藏视觉精修：羁绊贺卡升级「典藏邮品」风格（斜纹边/齿孔邮票/横格寄语/夜墨金主按钮）、10 类系统纪念卡升级「年鉴条目」星符与高对比强调色、情绪栏衬线等宽数字与暗夜心情徽章、温润手写楷体心声 OS、通话字幕磨砂与星夜劝睡幕布\n- Step 5 私人手札「Atelier 精装」细节升级（6 款皮面高光/颗粒烫金/缎面丝带/旧物三层阴影/纸缘陈化斑，.pj-lite 自动回退）+ 全局三主题/壁纸/减少动态/高对比度全链路兜底；完整保留偷窥仿真手机 iOS 远程镜像风、5 套 1:1 聊天皮肤与 1.69MB 瘦身架构",
+    "version": "9.24.0",
+    "versionCode": 151,
+    "headline": "全局/单聊聊天记录精准搜索定位 + 存储空间管家 + 羁绊贺卡 PNG 典藏邮品导出 + 全核心体检高危修复",
+    "notes": "- 全新「单聊 & 全局跨角色聊天记录精准搜索 + 按日期快速跳转」：支持空格多词高亮、按文字/语音/图片/转账/约会筛选与起止日期过滤，点击自动扩容长聊天窗口并定位高亮原楼层\n- 全新「💾 本地存储空间与缓存管理」管家：直观统计 7 大模块空间占用，支持一键安全清理孤儿语音/字体与临时缓存\n- 羁绊贺卡「保存 PNG」同步升级「典藏邮品」Canvas 导出（航空斜纹边/齿孔邮票/旋转邮戳/横格楷体寄语）+ 劝睡幕布语义化重构去 !important\n- 全核心模块 6 路并发深度体检高危缺陷集中修复：收藏配额保护防清空、带 ID 快捷记忆精确回溯、字体注销防异步竞态、文游重滚/切档防串写、手札 Emoji Unicode 分页防劈半",
     "publishedAt": "2026-12-23",
-    "apkName": "StarTale-v9.23.0.apk",
-    "sizeBytes": 1775477,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.23.0/StarTale-v9.23.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.23.0"
+    "apkName": "StarTale-v9.24.0.apk",
+    "sizeBytes": 1791861,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.24.0/StarTale-v9.24.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.24.0"
 }
