@@ -1,11 +1,11 @@
 {
-    "version": "9.25.0",
-    "versionCode": 152,
-    "headline": "「星图纪事 v9 · Phase 2」全站 6 大空间美学换装 + 双向拉黑主客体分离与解除后自然反应",
-    "notes": "- 「星图纪事 Celestial Almanac v9 · Phase 2」全站 6 大独立空间美学大换装全部上线：星语占卜馆、家产/OC 放映室、深夜吧台 & 软糖罐、角色关系网 & 人物画廊、查岗实时定位 & 梦境/上帝视角、v9.22~v9.24 全部新功能弹窗\n- 彻底修复双向拉黑主客体混淆（方案 A）：严格区分「我拉黑对方」与「对方拉黑/删除我」；我拉黑对方时顶部显示「已拉黑对方」、发消息不再误标红感叹号或弹出「被对方拒收/尝试哄回」，系统条支持一键「移出黑名单」\n- 解除拉黑后 2 小时内重新聊天时，角色将知晓刚被移出黑名单并贴合人设自然反应（委屈/道歉/嘴硬/阴阳怪气），同时预留时间戳钩子衔接后续跨渠道求原谅彩蛋",
+    "version": "9.26.0",
+    "versionCode": 153,
+    "headline": "「📨 跨渠道来信 / 拦截箱（方案 1）」：拉黑后按人设触发短信、0.01 元真实入账转账附言、小红本私信与陌生验证",
+    "notes": "- 「📨 跨渠道来信 / 拦截箱（方案 1）」上线：主动拉黑角色后主聊天零分裂，后台定时与手动感应均按角色人设触发 4 类跨渠道来信（📱 系统短信、💸 0.01~5.20 元转账附言、📕 小红本私信、👤 陌生小号好友验证），高冷克制型则会按性格忍住不打扰\n- 💸 转账附言支持一键「收下存入零钱」（真实入账小手机零钱账单，防重复领取）或「退回」；每条来信支持「简短回一句」（不解封即可收到角色短反应）、「屏蔽此渠道 / 全部静音」、「先不理」与「一键移出黑名单回主聊天」\n- 🧠 移出黑名单回主聊天时自动把拉黑期间的跨渠道来信、转账收退与简短回复汇总注入上下文，角色自然衔接绝不失忆；同步更新系统 BOT 知识库",
     "publishedAt": "2026-12-24",
-    "apkName": "StarTale-v9.25.0.apk",
-    "sizeBytes": 1804149,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.25.0/StarTale-v9.25.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.25.0"
+    "apkName": "StarTale-v9.26.0.apk",
+    "sizeBytes": 1820533,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.26.0/StarTale-v9.26.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.26.0"
 }
