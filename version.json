@@ -1,11 +1,11 @@
 {
-    "version": "9.27.1",
-    "versionCode": 155,
-    "headline": "彻底修复后台通知吞消息与 WakeLock 5 秒截断 + 追问冻结解耦主动消息 + 软糖药效实时倒计时",
-    "notes": "- 🔔 彻底修复后台/锁屏「通知栏挂着却 0 条消息、点进 App 才收到」根因 Bug：修正 notifyIncomingMessage 等 5 处前后台判定，严格以原生 AppBridge.isAppForeground() 为准，切出或锁屏绝不再误清未读或吞掉系统通知\n- ⚡ 修复原生后台心跳 5 秒提前砍断 WakeLock 与调度锁卡死：改为 35 秒安全兜底 + JS Promise.finally 主动释放，为主动私信与跨渠道来信接入独立 WakeLock 交接、超时自愈锁及后台 Doze 心跳\n- 🩺 保活通知栏保持静默绝不弹窗扰民，仅当系统回收界面进程时如实切为「后台待机中 · 点此打开重连消息引擎」；体检面板新增最近一次后台引擎心跳时间显示\n- 💬 追问冻结与主动发消息彻底解耦：短间隔消失追问不再推迟角色设定的主动发消息频率；若此前追问未回，后续主动发出的新日常严禁继续追问催回复，也绝不再触发二次追问\n- 🍬 聊天顶栏「药效 MM:SS」胶囊支持前台实时读秒倒计时，切后台自动暂停零耗电",
+    "version": "9.27.2",
+    "versionCode": 156,
+    "headline": "彻底清毒小手机底层 AI 味诱发词 + 上线可自定义全局「去 AI 味禁用词库」",
+    "notes": "- 🧹 彻底清毒小手机底层提示词中残留的 5 处 AI 味诱发源头（清除「值得记账的小事 / 偶尔翻旧账 / 赛博监工小本本 / 叮嘱喝热水 / 点杯热饮」），解决外挂世界书也压不住算账记账套话的问题\n- 🚫 新增高优先级「全局去 AI 味与禁用高频词」硬红线并全量注入单聊 / 主动发消息 / 群聊 / 跨渠道来信，默认封杀「吃热乎饭、趁热吃、好好吃饭、多喝热水、记账、算账、算总账、记一笔、小本本、翻旧账、真是拿你没办法、小笨蛋、拉黑警告」等 21 个高频油腻词及变体\n- ✍️ 在小手机「设置 → 模型与数据 → 随机性温度 / 文风与去 AI 味」支持自由增删拉黑口癖词、开关与一键恢复默认，并同步纳入全量一键大备份/恢复",
     "publishedAt": "2026-12-24",
-    "apkName": "StarTale-v9.27.1.apk",
+    "apkName": "StarTale-v9.27.2.apk",
     "sizeBytes": 1828725,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.27.1/StarTale-v9.27.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.27.1"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.27.2/StarTale-v9.27.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.27.2"
 }
