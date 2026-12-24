@@ -1,11 +1,11 @@
 {
-    "version": "10.1.0",
-    "versionCode": 159,
-    "headline": "万象模拟器 12 大精雕旗舰世界大圆满补齐！新增魔法学院/心动恋综/古代市井/青春校园（51结局 × 60成就）",
-    "notes": "- 🌌 万象模拟器「12 大精雕旗舰世界 + 万象自定义」大圆满补齐！全新上线 4 大满配旗舰世界：\n  1) 🪄 魔法学院 · 奇幻契约（羊皮纸皮肤 mofa / 学院晋升阶梯 / 猫头鹰校报 / 魔力亲和·学院积分·魔导金币 × 禁术反噬·教授稽查）\n  2) 💘 心动恋综 · 秘密疗愈馆（玫瑰信笺皮肤 meigui / 实时弹幕 CP 榜 / 露台关麦试探 / 恶意剪辑反杀 / 疗愈馆午夜指名）\n  3) 🏮 古代市井 · 风尘逆袭与商号（青川宣纸皮肤 qingchuan / 自立翻身 vs 契约掣肘博弈条 / 拍案赎身自立门户 / 茶行竞标）\n  4) 🎓 青春校园 · 大学人生（尺素书页皮肤 chisu / 校园动态局势雷达 / 暴雨晚自习共伞 / 校赛逆袭 / 跨年天台烟火，最适合携小手机现代角色共赴校园）\n- 🛡️ 全量经过双模型交叉审计精雕：引擎新增「单人好感+信任防跨人拼接校验」（杜绝甲高好感+乙高信任误触单人 HE），优化恋综/市井/校园数值成长闭环与 6 种角色性格底色台词\n- 🏆 全局图鉴与成就勋章墙同步扩容至「51 个差异化多线结局（48 旗舰+3 自定义）× 60 枚角色性格感知成就（12 跨世界+48 世界专属）」，100% 兼容旧存档与 v7 全量备份",
+    "version": "10.1.1",
+    "versionCode": 160,
+    "headline": "全局 API 连接池扩容至 8 槽位：新增万象模拟器 & IF 线回忆录独立按量 API 路由与局内一键切换",
+    "notes": "- 🔌 全局 API 连接池升级至 8 场景槽位：新增「🌌 万象模拟器 (worldsim)」与「📖 IF 线回忆录 (ifmemoir)」专属独立路由——高频多回合的万象模拟器可直接绑定高性价比按量计费/轻量快模型，低频长篇的 IF 线回忆录可单独指定文笔最强的模型，留空自动跟随默认，且自动纳入全量备份\n- ⚡ 局内一键快捷切换 + 单世界临时覆写：万象大厅顶栏与 IF 线回忆录馆顶栏均新增「🔌」按钮随时切换线路；万象局内「⚙ 设置」支持为单个世界存档临时覆写独立按量 API 与模型，并支持一键直达连接池新增按量中转线路",
     "publishedAt": "2026-12-25",
-    "apkName": "StarTale-v10.1.0.apk",
-    "sizeBytes": 2201880,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.1.0/StarTale-v10.1.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.1.0"
+    "apkName": "StarTale-v10.1.1.apk",
+    "sizeBytes": 2205976,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.1.1/StarTale-v10.1.1.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.1.1"
 }
