@@ -1,11 +1,11 @@
 {
-    "version": "10.1.1",
-    "versionCode": 160,
-    "headline": "全局 API 连接池扩容至 8 槽位：新增万象模拟器 & IF 线回忆录独立按量 API 路由与局内一键切换",
-    "notes": "- 🔌 全局 API 连接池升级至 8 场景槽位：新增「🌌 万象模拟器 (worldsim)」与「📖 IF 线回忆录 (ifmemoir)」专属独立路由——高频多回合的万象模拟器可直接绑定高性价比按量计费/轻量快模型，低频长篇的 IF 线回忆录可单独指定文笔最强的模型，留空自动跟随默认，且自动纳入全量备份\n- ⚡ 局内一键快捷切换 + 单世界临时覆写：万象大厅顶栏与 IF 线回忆录馆顶栏均新增「🔌」按钮随时切换线路；万象局内「⚙ 设置」支持为单个世界存档临时覆写独立按量 API 与模型，并支持一键直达连接池新增按量中转线路",
+    "version": "10.1.2",
+    "versionCode": 161,
+    "headline": "紧急真机交互大修复：根治万象模拟器卡片点不动、遮罩挡屏、回忆录弹窗压底与携伴选人失效",
+    "notes": "- 🔧 根治万象模拟器与 IF 线回忆录卡片点不动（P0 紧急修复）：修复 scene_theme_kit.css 中 .wsim-overlay 与 .st-raid-overlay 缺少默认隐藏规则导致关闭或挂起事件弹窗后全屏透明遮罩残留挡死全部卡片的致命 Bug，并增加 hidden/display 三重清理\n- 🔧 修复 IF 线回忆录馆弹窗压底（P0）：将 #viewIfMemoir 的 z-index 从误写的 10000 修正回 1165，彻底解决回忆录内点开 API 切换与纸张美化弹窗被压在底层看不见、点不动的问题\n- 🔧 修复向导第 3 步携伴角色卡片选不中（P0）：修复 getImportableChars() 缺失选择 id 且未兜底读取 phone_chats 的问题，兼容数字/字符串 ID，并改为 0ms 立即进入向导、后台静默加载角色绝不卡顿\n- 🔧 修复剧情选项空提交、ui.busy 异常锁死、跨 Tab 待处理事件缺失入口及首页入口委托加固；全部修复均已通过真实 Chrome 412×915 手机视口 25+ 次像素级点击 E2E 实测全绿",
     "publishedAt": "2026-12-25",
-    "apkName": "StarTale-v10.1.1.apk",
+    "apkName": "StarTale-v10.1.2.apk",
     "sizeBytes": 2205976,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.1.1/StarTale-v10.1.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.1.1"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.1.2/StarTale-v10.1.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.1.2"
 }
