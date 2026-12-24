@@ -1,11 +1,11 @@
 {
-    "version": "9.27.0",
-    "versionCode": 154,
-    "headline": "修复软糖药效升级消失 + 全站去冗余与搜索合一 + 跨渠道惊喜触发 + Phase 3 视觉收官",
-    "notes": "- 🍬 彻底修复软糖药效倒计时升级/重启消失 Bug：修正 social_play_engine 本地存储读写，药效倒计时/图鉴/勇气/吧台状态永久持久化并纳入全量备份恢复\n- 🔎 聊天列表搜索框合一（移除多余外挂「搜记录」按钮），全站清理冗余括号解说与说明书式废话\n- 📨 跨渠道来信改回「零预告惊喜感」：平时完全隐身，去掉手动感应按钮，仅真正收到角色跨渠道来信时自然浮现\n- ✨ 合入「星图纪事 v9 · Phase 3」收官 5 大模块视觉精修（钱包/大小号/表情包、朋友圈/名片/聊天详情、文游酒馆工坊、API/作息/纪念日配置舱、跨渠道票据精雕）",
+    "version": "9.27.1",
+    "versionCode": 155,
+    "headline": "彻底修复后台通知吞消息与 WakeLock 5 秒截断 + 追问冻结解耦主动消息 + 软糖药效实时倒计时",
+    "notes": "- 🔔 彻底修复后台/锁屏「通知栏挂着却 0 条消息、点进 App 才收到」根因 Bug：修正 notifyIncomingMessage 等 5 处前后台判定，严格以原生 AppBridge.isAppForeground() 为准，切出或锁屏绝不再误清未读或吞掉系统通知\n- ⚡ 修复原生后台心跳 5 秒提前砍断 WakeLock 与调度锁卡死：改为 35 秒安全兜底 + JS Promise.finally 主动释放，为主动私信与跨渠道来信接入独立 WakeLock 交接、超时自愈锁及后台 Doze 心跳\n- 🩺 保活通知栏保持静默绝不弹窗扰民，仅当系统回收界面进程时如实切为「后台待机中 · 点此打开重连消息引擎」；体检面板新增最近一次后台引擎心跳时间显示\n- 💬 追问冻结与主动发消息彻底解耦：短间隔消失追问不再推迟角色设定的主动发消息频率；若此前追问未回，后续主动发出的新日常严禁继续追问催回复，也绝不再触发二次追问\n- 🍬 聊天顶栏「药效 MM:SS」胶囊支持前台实时读秒倒计时，切后台自动暂停零耗电",
     "publishedAt": "2026-12-24",
-    "apkName": "StarTale-v9.27.0.apk",
-    "sizeBytes": 1824629,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.27.0/StarTale-v9.27.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.27.0"
+    "apkName": "StarTale-v9.27.1.apk",
+    "sizeBytes": 1828725,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v9.27.1/StarTale-v9.27.1.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v9.27.1"
 }
