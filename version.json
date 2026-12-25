@@ -1,11 +1,11 @@
 {
-    "version": "10.4.1",
-    "versionCode": 166,
-    "headline": "万象模拟器 1:1 移植小手机高仿真微信/iMessage/微信转账卡/黑金账单/iOS备忘录 + 彻底清除 36 角色与气泡 AI 味文案",
-    "notes": "- 📱 1:1 移植小手机高仿真界面（告别套娃假卡片）：现代系「手机」全出血复用小手机 1:1 微信（#EDEDED 画布、#95EC69 微信绿气泡与真实三角尖、居中递进分钟时间戳、原生橙色「微信转账」卡片与真实 #F7F7F7 底部输入栏）、1:1 苹果蓝白 iMessage 短信（自动识别短信渠道）、黑金银行副卡钱包与暖纸 iOS 备忘录\n- ✍️ 彻底大扫除全站 AI 味文案与系统机器腔：重写 12 大世界全部 36 位开局角色简介与关系，清除「A，也B / 令人不安 / 从不避讳」等对仗 AI 腔，态度标签精简为 2~4 字短词绝不再截断；彻底清除 42 处气泡内「姓名：」前缀与 36 条僵硬回执，去掉「此条讯息已回应，后续剧情将记住你的态度」等开发系统提示腔，保留真实可续聊输入栏\n- 📇 「关系」页与剧情页未读横幅清爽重排：移除头像重叠黑底编号与嵌套米色框，升级为无遮挡通讯录档案卡与 iOS 锁屏风格未读消息条；全量通过 25/25 Node 测试与 Chrome 412×915 实拍 13 张真机图逐张审验",
+    "version": "10.4.2",
+    "versionCode": 167,
+    "headline": "全部 12 大世界 5 大全出血 1:1 高仿真活载体全线补齐（微信/iMessage + 宣纸玉简 + 暗黑绿磷军用终端 + 冷钢监区暗格 + 火漆羊皮纸猫头鹰信使）",
+    "notes": "- ✦ 全部 12 大世界 5 大全出血 1:1 高仿真活载体全线补齐（零套娃卡片）：\n  1. 现代都市系（金丝雀/娱乐圈/恋综/校园）：1:1 移植小手机微信（#EDEDED 画布、#95EC69 微信绿气泡与橙色微信转账卡）、1:1 苹果蓝白 iMessage 短信、黑金银行卡账单与暖纸 iOS 备忘录\n  2. 古风权谋系（修仙/宫廷/市井）：全出血暖宣纸朱丝栏信笺、朱砂方印头像、左朱红/右青瓷回讯玉简与黑底朱边灵石/银两账簿\n  3. 悬疑科幻系（怪物调查员/末世囤货/哨向 ABO）：全出血暗黑点阵军用绿磷终端、CH-XX LIVE 频道条、绿磷信号接收条与琥珀预警选项\n  4. 禁闭铁窗：全出血零圆角冷钢暗黑监区、琥珀警戒栏与门缝折纸条对话\n  5. 魔法学院：独立拆分全出血复古羊皮纸、酒红火漆圆印与虚线信笺的猫头鹰秘信界面\n- ✅ 全部 6 套 Node 回归测试（25/25）全绿，Chrome 412×915 实拍全 5 套载体对话与关系页逐张审图通过",
     "publishedAt": "2026-12-25",
-    "apkName": "StarTale-v10.4.1.apk",
-    "sizeBytes": 2349482,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.4.1/StarTale-v10.4.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.4.1"
+    "apkName": "StarTale-v10.4.2.apk",
+    "sizeBytes": 2353578,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.4.2/StarTale-v10.4.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.4.2"
 }
