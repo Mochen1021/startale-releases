@@ -1,11 +1,11 @@
 {
-    "version": "10.2.1",
-    "versionCode": 163,
-    "headline": "紧急热修：根治万象模拟器开局向导安卓真机上下滑不动的嵌套滚动死锁 Bug",
-    "notes": "- 🔧 紧急热修：彻底根治万象模拟器开局向导（1/5~5/5）在安卓真机上「上下滑不动」的嵌套双滚筒死锁 Bug（拔除 .wsim-wizard-body / .wsim-builder-body 嵌套在 .wsim-scroll 内的 overflow-y:auto + overscroll-behavior:contain，统一由单滚筒 .wsim-scroll 以 flex:1 1 0% + touch-action:pan-y 丝滑滚动）\n- ✅ 全 6 大核心页面（大厅、向导 1 步、向导 4 步、剧情页、人脉页、主页）已通过 Chrome 412×915 零嵌套滚动死锁审计与真实手势滚动验收",
+    "version": "10.3.0",
+    "versionCode": 164,
+    "headline": "万象模拟器酒馆级美学大换血：全站去Emoji换线性SVG + 5大差异化骨相装帧 + 12世界提示词彻底剥离与纯文学重写",
+    "notes": "- ✦ 酒馆级 UI 骨相大换血（告别“改色+Emoji”）：全站移除廉价系统彩色大头 Emoji，全面换装定制 1.5px 极细线性 SVG 图标库与刊头排版；构建 5 套真正“骨相不同”的题材版式体系（古风线装书册双框朱印+汉字序号 壹/贰/叁、机密卷宗点阵底纹+分段刻度尺仪表条、高定黑金画报 0.5px 香槟发丝线+罗马数字、羊皮手账虚线装订+28px 信笺横格、冷峻铁窗零圆角钢印+3px 警戒细斜纹）\n- ✍️ 12 世界后台提示词 100% 物理剥离 + 纯文学引子与兜底首幕重写：彻底隔离给 AI 看的 aiDirectorGuide 与面向玩家的纯文学 worldPremise / fallbackOpening，严格按各世界对应文风重写全部 12 份无提示词、无 AI 套话的纯文学开篇\n- 🎬 电影感骨相开幕幕布：进入世界等待 AI 按文风实时生成第一幕时呈现专属开幕幕布，不再闪现模板文案；全 5 骨相与全 6 页滚动链均已通过 Chrome 412×915 实拍 10 张真机图与 21/21 Node 回归验收",
     "publishedAt": "2026-12-25",
-    "apkName": "StarTale-v10.2.1.apk",
-    "sizeBytes": 2234720,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.2.1/StarTale-v10.2.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.2.1"
+    "apkName": "StarTale-v10.3.0.apk",
+    "sizeBytes": 2251104,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.3.0/StarTale-v10.3.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.3.0"
 }
