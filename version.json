@@ -1,11 +1,11 @@
 {
-    "version": "11.0.1",
-    "versionCode": 178,
-    "headline": "彻底修复华为鸿蒙/小米/OPPO/vivo等多款安卓机型小手机相册老是打不开问题（原生4级相册降级链+瞬退自愈+非隐藏动态触发器）",
-    "notes": "### 🖼️ 星语手帐 v11.0.1：彻底修复多款安卓机型「小手机相册老是打不开」问题\n- **修复 Android 原生相册 URI 清空 Bug & 国产 ROM 闪退**：修复 Android 12 及以下 `ACTION_PICK` 调用 `setType()` 清空 `EXTERNAL_CONTENT_URI` 的底层冲突（改用 `setDataAndType`）；为全安卓机型建立 **4 级相册降级链**（`ACTION_PICK_IMAGES` → `ACTION_PICK` → `ACTION_GET_CONTENT` → `ACTION_OPEN_DOCUMENT`）并新增 **650ms 瞬退自动降级记忆**，自动绕过华为鸿蒙/部分国产 Android 13+ 阉割或闪退的 PhotoPicker，并杜绝异常后 WebView 永久锁死。\n- **补齐 Android 11+ `<queries>` 包可见性声明**：确保 `targetSdk 34` 下系统相册应用可被正常解析拉起。\n- **升级前端动态非隐藏文件选择器 & 友好提示**：告别 `<input hidden>` 单例复用在部分 WebView 吞点击/丢回调的问题，并在好友正在回复时点击相册给出明确提示而非静默无反应。",
+    "version": "11.0.2",
+    "versionCode": 179,
+    "headline": "万象模拟器沉浸感大扫除：金丝雀资金校准（杜绝首回合跑路）、全 App 内置「↗ 转发给联系人」、新消息改顶部自动横幅通知并清除多余功能解说",
+    "notes": "### ✨ 星语手帐 v11.0.2：万象模拟器沉浸感大扫除与全 App 原生分享\n- **金丝雀开局资金与逃跑门槛校准**：初始私房资金由 ¥12,000 下调为 ¥1,800，并真正校验逃跑路线的落地安顿费门槛（¥5,480），彻底杜绝第一回合直接买票通关，恢复攒私房基金/接商稿/周旋要钱的核心博弈体验。\n- **全 App 内置「↗ 转发给联系人」，彻底告别微信对话框剧透**：取消开局自动预塞钱包/日历单据，并移除微信「＋」里的全证据转发清单；现在在论坛、钱包、日历、出行、备忘录及全部 11 个专属模块里翻到任何记录，都可以直接点「↗ 转发」选择任意联系人发进对话。\n- **移除剧情页嵌入未读卡 + 全站去功能解说腔**：删掉剧情正文正中央常驻的白色未读提示卡片，新消息统一走顶部自动收起的浮动横幅通知；清理输入框攻略提示、标题系统前缀、副标题和各种多余解说文字。",
     "publishedAt": "2026-12-26",
-    "apkName": "StarTale-v11.0.1.apk",
+    "apkName": "StarTale-v11.0.2.apk",
     "sizeBytes": 2754986,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.0.1/StarTale-v11.0.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.0.1"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.0.2/StarTale-v11.0.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.0.2"
 }
