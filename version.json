@@ -1,11 +1,11 @@
 {
-    "version": "11.0.0",
-    "versionCode": 177,
-    "headline": "万象模拟器 v11.0 底层大重构：全应用-剧情统一 AI 自主调度总线 + 12 世界去同质化专属灵魂模块（告别硬塞出行跑路）+ 左侧自由行动全面解放 + 12 世界 3 秒入戏白话开头！",
-    "notes": "### ⚡ 万象模拟器 v11.0.0：全应用-剧情统一 AI 自主联动总线 + 12 世界去同质化专属灵魂模块 + 3 秒入戏白话开场\n- **打通全部应用与左侧现场的统一 AI 自主调度总线（`worldOps[]`）**：不再局限于发定位和拍单子！无论是微信聊天、左侧现场自由行动，还是专属模块/论坛/电话里的操作，AI 都可以根据剧情因果自主调用本世界已启用的任意通道（发微信/短信/转账、打来电话、发或删热搜爆帖、篡改规则或改动体征指标、生成新凭据、实时推进左侧现场剧情）。\n- **拆掉固定 8 宫格换皮与莫名其妙的「出行跑路」**：仅在金丝雀、末世囤货、孤岛典狱长 3 个核心逃生/撤离世界保留出行；其余 9 个世界彻底砍掉多余出行跑路，11 个非金丝雀世界各自装配独有灵魂交互模块（ABO 体征监测仪、规则怪谈《夜班守则》、娱乐圈公关战情台、恋综心动投票箱、校园教务系统、末世避难所仓库、典狱长监区名册、修仙命灯玉牒、深宫医案起居注、江湖身契账簿、魔法契约卷匣）。\n- **全面解放左侧「剧情」与微信「＋」自由度**：左侧剧情常驻自由行动输入框，任何时候都能直接开口或动手并自动联动右侧设备；微信「＋」升级为全生态通用联动抽屉（发定位 / 打语音 / 主动转账 / 拍单据 / 一键转发本世界任意应用记录对质）。\n- **治本消除架空开头不知所云与文风压叙事**：重塑文风引擎退居二线（ABO/规则怪谈等默认改用清晰白描），全部 12 个世界 Act 1 开头重写为 3 秒入戏零 AI 味大白话开场。",
-    "publishedAt": "2026-12-25",
-    "apkName": "StarTale-v11.0.0.apk",
+    "version": "11.0.1",
+    "versionCode": 178,
+    "headline": "彻底修复华为鸿蒙/小米/OPPO/vivo等多款安卓机型小手机相册老是打不开问题（原生4级相册降级链+瞬退自愈+非隐藏动态触发器）",
+    "notes": "### 🖼️ 星语手帐 v11.0.1：彻底修复多款安卓机型「小手机相册老是打不开」问题\n- **修复 Android 原生相册 URI 清空 Bug & 国产 ROM 闪退**：修复 Android 12 及以下 `ACTION_PICK` 调用 `setType()` 清空 `EXTERNAL_CONTENT_URI` 的底层冲突（改用 `setDataAndType`）；为全安卓机型建立 **4 级相册降级链**（`ACTION_PICK_IMAGES` → `ACTION_PICK` → `ACTION_GET_CONTENT` → `ACTION_OPEN_DOCUMENT`）并新增 **650ms 瞬退自动降级记忆**，自动绕过华为鸿蒙/部分国产 Android 13+ 阉割或闪退的 PhotoPicker，并杜绝异常后 WebView 永久锁死。\n- **补齐 Android 11+ `<queries>` 包可见性声明**：确保 `targetSdk 34` 下系统相册应用可被正常解析拉起。\n- **升级前端动态非隐藏文件选择器 & 友好提示**：告别 `<input hidden>` 单例复用在部分 WebView 吞点击/丢回调的问题，并在好友正在回复时点击相册给出明确提示而非静默无反应。",
+    "publishedAt": "2026-12-26",
+    "apkName": "StarTale-v11.0.1.apk",
     "sizeBytes": 2754986,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.0.0/StarTale-v11.0.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.0.0"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.0.1/StarTale-v11.0.1.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.0.1"
 }
