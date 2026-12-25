@@ -1,11 +1,11 @@
 {
-    "version": "10.2.0",
-    "versionCode": 162,
-    "headline": "万象模拟器视觉与叙事双大翻修：重做人脉卡/局势弹窗/移动端UI + 内置10套精品文风 + 尺度可调与一键纯剧情过滤 + AI实时小说级开场",
-    "notes": "- 🎨 万象模拟器移动端 UI 彻底翻修（已逐页真机 412×915 实拍 9 张截图肉眼验收）：彻底重写人脉卡片上下分层布局（告别姓名身份挤成 1 字宽竖排）、重构局势事件高能弹窗 .st-raid-v2-card（告别顶部纯黑截断、两列竖排按钮与白底裸输入框）、修复顶栏返回胶囊三行溢出、双栏心声暗色融合与轻盈单条成就提示\n- ✍️ 内置 10 套精品情景文风预设库（assets/world_sim_styles.js）：提炼上流冷奢/高干、花千骨古风辞赋、盗墓笔记粗粝限知、黑色幽默与蒙太奇、龙族冷焰史诗、冷意识流、青春钝痛、晋江第二人称、清润白描与自定义文风，12 大旗舰世界自动匹配推荐文风且开局向导/局内设置随时切换，内置去油/防全知/防冷淡人类写作铁律\n- 🎚️ 3 档剧情尺度 + 顶栏「🛡️」一键纯剧情过滤：支持「纯剧情过滤 SFW」「暧昧张力（默认）」「剧情向成人深描（NSFW 作为人物塑造与剧情推进的可选维度）」自由切换；不想看相关内容时顶栏一键过滤立刻切回纯剧情，并自动隐藏偏成人标签\n- 🎬 AI 按当前文风实时撰写第一幕小说级开场 + 清除 88 处公文腔与病句：创建世界直达剧情页实时生成电影感首幕与 3 个活人动作分支（支持换文风一键重写开场，离线平滑回退），彻底重写 11 条局势事件共 88 处公文套话选项并修复「下一个天」病句",
+    "version": "10.2.1",
+    "versionCode": 163,
+    "headline": "紧急热修：根治万象模拟器开局向导安卓真机上下滑不动的嵌套滚动死锁 Bug",
+    "notes": "- 🔧 紧急热修：彻底根治万象模拟器开局向导（1/5~5/5）在安卓真机上「上下滑不动」的嵌套双滚筒死锁 Bug（拔除 .wsim-wizard-body / .wsim-builder-body 嵌套在 .wsim-scroll 内的 overflow-y:auto + overscroll-behavior:contain，统一由单滚筒 .wsim-scroll 以 flex:1 1 0% + touch-action:pan-y 丝滑滚动）\n- ✅ 全 6 大核心页面（大厅、向导 1 步、向导 4 步、剧情页、人脉页、主页）已通过 Chrome 412×915 零嵌套滚动死锁审计与真实手势滚动验收",
     "publishedAt": "2026-12-25",
-    "apkName": "StarTale-v10.2.0.apk",
+    "apkName": "StarTale-v10.2.1.apk",
     "sizeBytes": 2234720,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.2.0/StarTale-v10.2.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.2.0"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v10.2.1/StarTale-v10.2.1.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v10.2.1"
 }
