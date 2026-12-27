@@ -1,11 +1,11 @@
 {
-    "version": "11.3.5",
-    "versionCode": 189,
-    "headline": "内置 API 常见报错自动翻译与报错码速查表，排查连接问题更省心。",
-    "notes": "### 星语手帐 v11.3.5 更新内容\n- API 报错自动翻成人话：遇到常见状态码（400~504）、超时、SSL、断流跨域、余额不足、上下文超长或审核拦截，直接给出原因与排查建议。\n- API 设置新增「报错码速查」入口，支持按数字码或关键词实时搜索。",
+    "version": "11.3.6",
+    "versionCode": 190,
+    "headline": "IF 线指令取消字数截断，通知栏支持多条叠加展开，生图锁死角色性别并减少尬拍。",
+    "notes": "### 星语手帐 v11.3.6 更新内容\n- IF 线指令、额外要求、续写分叉与灵感笺全部取消字数上限，粘贴超长指令不再被截断。\n- 通知栏消息叠加时显示具体条数（如「角色名 (3条)」），点展开箭头即可完整查看多条未读消息。\n- 小手机生图按角色人设锁死性别，减少男角色被画成女生的情况，并禁止聊到日常物品时强行拍带货合影。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.5.apk",
-    "sizeBytes": 2914730,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.5/StarTale-v11.3.5.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.5"
+    "apkName": "StarTale-v11.3.6.apk",
+    "sizeBytes": 2918826,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.6/StarTale-v11.3.6.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.6"
 }
