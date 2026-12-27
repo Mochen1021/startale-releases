@@ -1,11 +1,11 @@
 {
-    "version": "11.3.7",
-    "versionCode": 191,
-    "headline": "IF 线支持自选读取更多主线聊天与完整记忆，新增改写正文、重生成本章与报错诊断。",
-    "notes": "### 星语手帐 v11.3.7 更新内容\n- IF 线「带上此刻的默契」可自选读取最近 20/40/80/150 条、全部或手填条数，且不再截断单条长消息。\n- 支持同步带入主线聊天总结、长期记忆与你的个人人设（只读不回写主线）。\n- 新增超长篇档位与自定义字数，长篇自动防截断并放宽等待时间。\n- 阅读页新增「改正文」「重写本章」，续写或重写时可一键同步最新主线聊天。\n- IF 线请求失败时直接显示具体报错原因与解决建议，可一键跳转报错速查表。",
+    "version": "11.3.8",
+    "versionCode": 192,
+    "headline": "API 设置新增群聊分享一键识别新建连接、实时查余额，以及低额度静默提醒。",
+    "notes": "### 星语手帐 v11.3.8 更新内容\n- API 配置新增「识别粘贴」：整段群聊分享文本一键提取链接、密钥与站名，默认自动新建连接并拉取模型。\n- 新增「查余额」与预设余量标签：支持主流中转站、公益站等实时读取剩余额度、总额度、过期时间与限用模型。\n- 新增后台低余额提醒：聊天过程中自动巡检额度，快用完或密钥失效时在顶部轻飘提示，不打断对话。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.7.apk",
-    "sizeBytes": 2922922,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.7/StarTale-v11.3.7.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.7"
+    "apkName": "StarTale-v11.3.8.apk",
+    "sizeBytes": 2935210,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.8/StarTale-v11.3.8.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.8"
 }
