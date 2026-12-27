@@ -1,11 +1,11 @@
 {
-    "version": "11.3.1",
-    "versionCode": 185,
-    "headline": "修复聊天打字时右侧发送按钮反复跳动的问题。",
-    "notes": "### 星语手帐 v11.3.1 更新内容\n- 修复聊天打字时右侧「发送」按钮跟着反复跳动的问题。\n- 去掉未读红点与气泡角标在刷新时的重复闪烁动画。",
+    "version": "11.3.2",
+    "versionCode": 186,
+    "headline": "API 预设切换与一键覆盖更顺手，关闭大图不再拖慢发糊。",
+    "notes": "### 星语手帐 v11.3.2 更新内容\n- API 预设切换更顺手：连接预设与一键覆盖移到顶部，切连接自动带出对应模型；若部分角色设了专属模型会保留不动并明确提醒。\n- 去掉关闭聊天大图的缓慢缩回与背景模糊，点击立刻干脆收起。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.1.apk",
-    "sizeBytes": 2902442,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.1/StarTale-v11.3.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.1"
+    "apkName": "StarTale-v11.3.2.apk",
+    "sizeBytes": 2906538,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.2/StarTale-v11.3.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.2"
 }
