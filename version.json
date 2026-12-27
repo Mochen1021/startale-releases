@@ -1,11 +1,11 @@
 {
-    "version": "11.3.4",
-    "versionCode": 188,
-    "headline": "万象钱包与流水列表排版改版，去掉逐条套框更清爽。",
-    "notes": "### 星语手帐 v11.3.4 更新内容\n- 万象世界钱包与流水列表排版改版：受控卡突出核心额度数字，去掉多余进度条和套框。\n- 可办事项与近期流水收进统一分组列表，改用浅分割线与对账单式金额右对齐，查看明细和转发改为清爽轻文字操作。",
+    "version": "11.3.5",
+    "versionCode": 189,
+    "headline": "内置 API 常见报错自动翻译与报错码速查表，排查连接问题更省心。",
+    "notes": "### 星语手帐 v11.3.5 更新内容\n- API 报错自动翻成人话：遇到常见状态码（400~504）、超时、SSL、断流跨域、余额不足、上下文超长或审核拦截，直接给出原因与排查建议。\n- API 设置新增「报错码速查」入口，支持按数字码或关键词实时搜索。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.4.apk",
-    "sizeBytes": 2906538,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.4/StarTale-v11.3.4.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.4"
+    "apkName": "StarTale-v11.3.5.apk",
+    "sizeBytes": 2914730,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.5/StarTale-v11.3.5.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.5"
 }
