@@ -1,11 +1,11 @@
 {
-    "version": "11.3.10",
-    "versionCode": 194,
-    "headline": "修复弹窗内滑动列表误触下拉、拖拽时弹窗变半透明重影及松手抽搐的问题。",
-    "notes": "### 星语手帐 v11.3.10 更新内容\n- 修复弹窗内滑动列表（如世界书、记忆本等）容易误触下拉关闭的问题。\n- 修复下拉弹窗时整个卡片变半透明、和背后文字重影的问题，现在只淡出背景遮罩。\n- 修复拖拽松手回弹后会莫名重播一次进场跳动的问题。",
-    "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.10.apk",
-    "sizeBytes": 2935210,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.10/StarTale-v11.3.10.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.10"
+    "version": "11.3.11",
+    "versionCode": 195,
+    "headline": "大幅削减约会剧场与小手机的 AI 味、排比句式与选项式逼问。",
+    "notes": "### 星语手帐 v11.3.11 更新内容\n- 补齐约会剧场的反 AI 味硬规则，严禁正文结尾冒出「你是选……还是……」等选择题式反问。\n- 将去排比、去「不是……而是……」、去网文油腻套话和白描口语原则打进底层提示词，小手机、约会与 IF 线同步生效。\n- 清理约会提示词里的老套浪漫模板词，并将约会默认温度与小手机对齐。",
+    "publishedAt": "2026-12-28",
+    "apkName": "StarTale-v11.3.11.apk",
+    "sizeBytes": 2939306,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.11/StarTale-v11.3.11.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.11"
 }
