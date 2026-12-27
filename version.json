@@ -1,11 +1,11 @@
 {
-    "version": "11.3.9",
-    "versionCode": 193,
-    "headline": "识别粘贴支持无站名时自动反查真实站点名，并自动对齐各站额度换算倍率。",
-    "notes": "### 星语手帐 v11.3.9 更新内容\n- 群聊分享只有裸链接和密钥、没写站名时，自动反查真实站点名并命名连接预设。\n- 查余额时自动读取各站自己的额度换算倍率，改过倍率的公益站也能算准剩余金额。",
+    "version": "11.3.10",
+    "versionCode": 194,
+    "headline": "修复弹窗内滑动列表误触下拉、拖拽时弹窗变半透明重影及松手抽搐的问题。",
+    "notes": "### 星语手帐 v11.3.10 更新内容\n- 修复弹窗内滑动列表（如世界书、记忆本等）容易误触下拉关闭的问题。\n- 修复下拉弹窗时整个卡片变半透明、和背后文字重影的问题，现在只淡出背景遮罩。\n- 修复拖拽松手回弹后会莫名重播一次进场跳动的问题。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.9.apk",
+    "apkName": "StarTale-v11.3.10.apk",
     "sizeBytes": 2935210,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.9/StarTale-v11.3.9.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.9"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.10/StarTale-v11.3.10.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.10"
 }
