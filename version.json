@@ -1,11 +1,11 @@
 {
-    "version": "11.3.0",
-    "versionCode": 184,
-    "headline": "小手机过渡动画与手势全面升级，界面更清爽，还悄悄留了一点小惊喜。",
-    "notes": "### 星语手帐 v11.3.0 更新内容\n- **动效与手势升级**：页面切换改为顺滑推入，支持左边缘右滑返回；弹窗支持下滑关闭，聊天抽屉、全屏大图、浮层与推送横幅都加上了自然过渡，可在「外观与通知 → 动效与触感」里自由调整。\n- **界面更清爽**：清理了全站多余的说明文字和冗余图标，阅读与设置更干净。\n- **一点不预告的小惊喜**：平时看不见，留待你们在聊天里自然遇见。",
+    "version": "11.3.1",
+    "versionCode": 185,
+    "headline": "修复聊天打字时右侧发送按钮反复跳动的问题。",
+    "notes": "### 星语手帐 v11.3.1 更新内容\n- 修复聊天打字时右侧「发送」按钮跟着反复跳动的问题。\n- 去掉未读红点与气泡角标在刷新时的重复闪烁动画。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.0.apk",
+    "apkName": "StarTale-v11.3.1.apk",
     "sizeBytes": 2902442,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.0/StarTale-v11.3.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.0"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.1/StarTale-v11.3.1.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.1"
 }
