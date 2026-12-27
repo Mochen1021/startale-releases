@@ -1,11 +1,11 @@
 {
-    "version": "11.3.8",
-    "versionCode": 192,
-    "headline": "API 设置新增群聊分享一键识别新建连接、实时查余额，以及低额度静默提醒。",
-    "notes": "### 星语手帐 v11.3.8 更新内容\n- API 配置新增「识别粘贴」：整段群聊分享文本一键提取链接、密钥与站名，默认自动新建连接并拉取模型。\n- 新增「查余额」与预设余量标签：支持主流中转站、公益站等实时读取剩余额度、总额度、过期时间与限用模型。\n- 新增后台低余额提醒：聊天过程中自动巡检额度，快用完或密钥失效时在顶部轻飘提示，不打断对话。",
+    "version": "11.3.9",
+    "versionCode": 193,
+    "headline": "识别粘贴支持无站名时自动反查真实站点名，并自动对齐各站额度换算倍率。",
+    "notes": "### 星语手帐 v11.3.9 更新内容\n- 群聊分享只有裸链接和密钥、没写站名时，自动反查真实站点名并命名连接预设。\n- 查余额时自动读取各站自己的额度换算倍率，改过倍率的公益站也能算准剩余金额。",
     "publishedAt": "2026-12-27",
-    "apkName": "StarTale-v11.3.8.apk",
+    "apkName": "StarTale-v11.3.9.apk",
     "sizeBytes": 2935210,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.8/StarTale-v11.3.8.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.8"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.9/StarTale-v11.3.9.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.9"
 }
