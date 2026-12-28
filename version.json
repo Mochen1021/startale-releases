@@ -1,11 +1,11 @@
 {
-    "version": "11.4.1",
-    "versionCode": 198,
-    "headline": "安卓端全接口接入原生网络转发，彻底告别中转站跨域（CORS）报错。",
-    "notes": "### 星语手帐 v11.4.1 更新内容\n- 全接口原生网络转发（免 CORS 限制）：拉取模型列表、测试连通性、查余额、识别站名、语音合成、生图和联网搜索全面改走安卓原生通道，不再受中转站未开跨域导致的 Failed to fetch 报错。\n- 优化无限令牌余额读取：兼容返回账户级余额的新版中转站，使用无限额度令牌时也能直接显示账户剩余额度。",
+    "version": "11.4.2",
+    "versionCode": 199,
+    "headline": "闪购淘物流畅度全面提速，同一商品不同规格现已支持各自独立定价。",
+    "notes": "### 星语手帐 v11.4.2 更新内容\n- 闪购淘物全面提速：切底部栏、点分类、进出商品详情和调整购物车数量都改为即时响应，从详情返回也会留在原来的浏览位置，不再卡顿。\n- 同商品不同规格独立定价：份量、加料、礼盒装、容量或数量不同的规格都会按实际差价显示并实时变价，加购、结算和分享给好友都按所选规格计价。",
     "publishedAt": "2026-12-28",
-    "apkName": "StarTale-v11.4.1.apk",
-    "sizeBytes": 2959786,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.4.1/StarTale-v11.4.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.4.1"
+    "apkName": "StarTale-v11.4.2.apk",
+    "sizeBytes": 2972074,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.4.2/StarTale-v11.4.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.4.2"
 }
