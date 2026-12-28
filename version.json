@@ -1,11 +1,11 @@
 {
-    "version": "11.4.3",
-    "versionCode": 200,
-    "headline": "全应用上线动态防复读机制，治好反复报门牌号、动作换皮复读和群聊报错。",
-    "notes": "### 星语手帐 v11.4.3 更新内容\n- 全应用上线动态防复读机制：覆盖单聊、群聊、心声、约会、手札、朋友圈、小红本、偷窥、IF 线、文游酒馆与万象世界，自动识别前几轮反复出现的门牌号、高频词和招牌动作并强制换新表达。\n- 约会剧场锁死第二人称「你」不再跳成「她/他」，并顺手修复了群聊回复报错的问题。",
+    "version": "11.5.0",
+    "versionCode": 201,
+    "headline": "万象大厅底部新增独立专区「里世界 · 暗夜档案馆」，上线三套暗黑心理博弈剧本与自由工坊。",
+    "notes": "### 星语手帐 v11.5.0 更新内容\n- 万象大厅最下方新增独立专区「里世界 · 暗夜档案馆」，首次进入需确认已满 18 周岁（单设备确认一次即可），暗夜存档与常规世界隔离管理。\n- 上线三套暗黑心理博弈剧本《常识改写 · 失真法则》《暗室审讯 · 猎物与网》《危险修罗场 · 独占博弈》及《原创暗夜工坊》，各自配专属实时互动面板。\n- 胶囊快选开局支持 1～4 位性格多选与即时台词预览、随机生成或只读带入小手机角色卡，并可直接挂载自己的世界书与文风预设。",
     "publishedAt": "2026-12-28",
-    "apkName": "StarTale-v11.4.3.apk",
-    "sizeBytes": 2984362,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.4.3/StarTale-v11.4.3.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.4.3"
+    "apkName": "StarTale-v11.5.0.apk",
+    "sizeBytes": 3049898,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.5.0/StarTale-v11.5.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.5.0"
 }
