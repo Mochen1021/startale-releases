@@ -1,11 +1,11 @@
 {
-    "version": "11.3.12",
-    "versionCode": 196,
-    "headline": "修复私人手札 AI 味、多余翻译纸条卡屏、发送失败被回复以及纪念日串角四项问题。",
-    "notes": "### 星语手帐 v11.3.12 更新内容\n- 私人手札去 AI 味：收紧手札写作文风，去掉霸总独白、排比套话和强行总结，更贴近角色日常随手记的感觉。\n- 修复翻译纸条与滚动问题：正常中文手札不再附带多余翻译纸条；长随手记与译文卡片限制高度并支持顺滑上下滚动，不会再截断或翻不动。\n- 发送失败的消息不再被对方看见：显示红感叹号未发出去（或被拒收）的消息不会被对方误读或回复，点击感叹号重发后才会发出。\n- 修复纪念事件串角：角色专属纪念日（如初吻等）只在对应窗口出现，打开其他窗口会自动清理旧的串角卡片，并支持在纪念日列表查看和指定归属角色。",
+    "version": "11.4.0",
+    "versionCode": 197,
+    "headline": "大幅强化后台生成与防断流保活，切后台、息屏也能继续写完文字不截断。",
+    "notes": "### 星语手帐 v11.4.0 更新内容\n- 流式生成全面走后台原生通道：文游、酒馆、约会剧场、IF 线、小手机等切后台或息屏时不再被掐断，后台继续收字并在切回时自动补齐。\n- 全场景自动保活与长思考支持：所有生成统一自动申请后台保活，不再因页面回收被强行断开；放宽长思考和长篇超时，回前台不再误判超时。\n- 断流保留半截正文自动续写：中途网络波动断流时自动保留已生成内容并无缝接着写完，不再白跑也不重复计费。\n- 后台生成完成提醒与防闪退加固：切出去刷别的 App 时长文写完会发提醒通知；同步补齐新系统后台防崩和页面异常恢复。",
     "publishedAt": "2026-12-28",
-    "apkName": "StarTale-v11.3.12.apk",
-    "sizeBytes": 2943402,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.12/StarTale-v11.3.12.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.12"
+    "apkName": "StarTale-v11.4.0.apk",
+    "sizeBytes": 2959786,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.4.0/StarTale-v11.4.0.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.4.0"
 }
