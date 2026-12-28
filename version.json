@@ -1,11 +1,11 @@
 {
-    "version": "11.5.1",
-    "versionCode": 202,
-    "headline": "万象世界全面打通外挂预设与世界书挂载，新增虚构剧场不出戏锚定开关。",
-    "notes": "### 星语手帐 v11.5.1 更新内容\n- 万象世界表/里世界统一打通外挂预设库与多选世界书挂载，支持在万象大厅设全局默认，也可在开局页和局内设置随时单独覆盖，并自动过滤易与互动格式冲突的标签。\n- 新增「虚构剧场不出戏锚定」开关（默认开启），明确架空互动小说语境，减少 AI 突然跳戏道歉或说教，支持全局和单局随时切换。",
+    "version": "11.5.2",
+    "versionCode": 203,
+    "headline": "优化万象暗夜专区预设隔离与叙事体验，预设库新增一套轻量白描预设。",
+    "notes": "### 星语手帐 v11.5.2 更新内容\n- 优化万象暗夜专区的预设、世界书与叙事开关，与常规世界彻底分槽，互不串扰。\n- 预设库内置新增一套轻量电影感白描预设，内含 5 条可单独开关的叙事模块。",
     "publishedAt": "2026-12-28",
-    "apkName": "StarTale-v11.5.1.apk",
-    "sizeBytes": 3053994,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.5.1/StarTale-v11.5.1.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.5.1"
+    "apkName": "StarTale-v11.5.2.apk",
+    "sizeBytes": 3058090,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.5.2/StarTale-v11.5.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.5.2"
 }
