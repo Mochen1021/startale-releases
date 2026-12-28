@@ -1,11 +1,11 @@
 {
-    "version": "11.4.3",
-    "versionCode": 200,
-    "headline": "小手机与约会剧场新增动态防复读冷却，治好反复报门牌号和复读挡风动作。",
-    "notes": "### 星语手帐 v11.4.3 更新内容\n- 新增动态防复读冷却：小手机聊天、心声、手札与约会剧场会自动捕捉前几轮刚反复说过的门牌/房号、高频词句和招牌肢体动作，本轮强制换新表达，不再当复读机。\n- 约会剧场加固：锁死第二人称「你」不再中途跳成「她/他」，并拦截「没有……而是……」等模板句式。",
+    "version": "11.4.2",
+    "versionCode": 199,
+    "headline": "闪购淘物流畅度全面提速，同一商品不同规格现已支持各自独立定价。",
+    "notes": "### 星语手帐 v11.4.2 更新内容\n- 闪购淘物全面提速：切底部栏、点分类、进出商品详情和调整购物车数量都改为即时响应，从详情返回也会留在原来的浏览位置，不再卡顿。\n- 同商品不同规格独立定价：份量、加料、礼盒装、容量或数量不同的规格都会按实际差价显示并实时变价，加购、结算和分享给好友都按所选规格计价。",
     "publishedAt": "2026-12-28",
-    "apkName": "StarTale-v11.4.3.apk",
+    "apkName": "StarTale-v11.4.2.apk",
     "sizeBytes": 2972074,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.4.3/StarTale-v11.4.3.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.4.3"
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.4.2/StarTale-v11.4.2.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.4.2"
 }
