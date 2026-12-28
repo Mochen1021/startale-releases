@@ -1,11 +1,11 @@
 {
-    "version": "11.3.11",
-    "versionCode": 195,
-    "headline": "大幅削减约会剧场与小手机的 AI 味、排比句式与选项式逼问。",
-    "notes": "### 星语手帐 v11.3.11 更新内容\n- 补齐约会剧场的反 AI 味硬规则，严禁正文结尾冒出「你是选……还是……」等选择题式反问。\n- 将去排比、去「不是……而是……」、去网文油腻套话和白描口语原则打进底层提示词，小手机、约会与 IF 线同步生效。\n- 清理约会提示词里的老套浪漫模板词，并将约会默认温度与小手机对齐。",
+    "version": "11.3.12",
+    "versionCode": 196,
+    "headline": "修复私人手札 AI 味、多余翻译纸条卡屏、发送失败被回复以及纪念日串角四项问题。",
+    "notes": "### 星语手帐 v11.3.12 更新内容\n- 私人手札去 AI 味：收紧手札写作文风，去掉霸总独白、排比套话和强行总结，更贴近角色日常随手记的感觉。\n- 修复翻译纸条与滚动问题：正常中文手札不再附带多余翻译纸条；长随手记与译文卡片限制高度并支持顺滑上下滚动，不会再截断或翻不动。\n- 发送失败的消息不再被对方看见：显示红感叹号未发出去（或被拒收）的消息不会被对方误读或回复，点击感叹号重发后才会发出。\n- 修复纪念事件串角：角色专属纪念日（如初吻等）只在对应窗口出现，打开其他窗口会自动清理旧的串角卡片，并支持在纪念日列表查看和指定归属角色。",
     "publishedAt": "2026-12-28",
-    "apkName": "StarTale-v11.3.11.apk",
-    "sizeBytes": 2939306,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.11/StarTale-v11.3.11.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.11"
+    "apkName": "StarTale-v11.3.12.apk",
+    "sizeBytes": 2943402,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.3.12/StarTale-v11.3.12.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.3.12"
 }
