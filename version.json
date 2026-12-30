@@ -1,11 +1,11 @@
 {
-    "version": "11.5.5",
-    "versionCode": 206,
-    "headline": "桌游合集新增 3 款心理博弈新局，万象新增 3 部纯场景文游，并修复朋友圈偶发半截话与暗夜预设占槽问题。",
-    "notes": "### 星语手帐 v11.5.5 更新内容\n- **一起玩新增 3 款心理博弈桌游**：新增 1v1「午夜海关」、3~5 人「黑市拍卖会」与 5 人推理「停电列车」，支持按角色性格自动出牌飙戏，断网也能完整玩完。\n- **新增 3 部纯场景文游**：常规大厅新增浪漫假面舞会《今夜不相识》，暗夜专区新增两部沉浸式双人场景剧目，去掉多余数值条，专注对话与拉扯。\n- **暗夜文风内置不再占用外挂槽位**：暗夜默认文风已直接融入底层，不再默认占住你的外挂预设位置，可以放心叠加自己导入的预设。\n- **修复朋友圈偶发只说半截话**：修正了发圈提示词里的歧义写法，动态现在会自然把话说完整，不再莫名掐断。",
-    "publishedAt": "2026-12-29",
-    "apkName": "StarTale-v11.5.5.apk",
-    "sizeBytes": 3172778,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.5.5/StarTale-v11.5.5.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.5.5"
+    "version": "11.5.6",
+    "versionCode": 207,
+    "headline": "优化暗夜专区阅读节奏与界面清爽度，修复后续记录印章和长标题显示问题。",
+    "notes": "### 星语手帐 v11.5.6 更新内容\n- **暗夜专区全剧目统一清爽场景界面**：三部经典暗夜剧目与原创暗夜工坊新开局后，统一去掉多余数值条与案卷面板，直接进入更沉浸的剧情与暗夜笔记体验（旧存档不受影响）。\n- **暗夜剧情节奏更连贯直接**：理顺暗夜剧目的推进逻辑与默认白描文风，减少无关绕弯和反复查证，对白与剧情过渡更干脆。\n- **修复印章错标与长标题截断**：修复后续回合右上角印章仍误显示「初幕」的问题，并将暗夜长标题改为界面自然省略展示，不再从词句中间硬切。",
+    "publishedAt": "2026-12-30",
+    "apkName": "StarTale-v11.5.6.apk",
+    "sizeBytes": 3180970,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.5.6/StarTale-v11.5.6.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.5.6"
 }
