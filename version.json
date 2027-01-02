@@ -1,11 +1,11 @@
 {
-    "version": "11.6.0",
-    "versionCode": 211,
-    "headline": "重磅升级安卓后台保活防杀与防丢回复机制，并彻底修复高清生图生成成功却不显示的问题。",
-    "notes": "### 星语手帐 v11.6.0 更新内容\n- **安卓后台回复防丢全面加固**：发消息那一刻就提前开启后台守护并锁住页面防回收，切回 App 先直接取回已经生成好的回复，不再动不动提示拉取失败或白屏重加载。\n- **新增本地防丢信箱（杀后台也不白花额度）**：就算手机把后台页面彻底清掉重建，系统后台收到的回复也会先安全存好并提醒你，重新打开直接显示出来，不用重新发请求。\n- **荣耀 / 小米一键直达防杀设置**：后台保活体检页自动识别荣耀和小米机型，新增一键直达应用启动管理、自启动与省电无限制的快捷入口。\n- **彻底修复高清图片生成成功却不显示**：升级大图分段回传通道并兼容更多生图接口格式，解决闪购外卖与小手机高清实拍图接口扣费出图后画面仍然空白的问题。",
+    "version": "11.6.1",
+    "versionCode": 212,
+    "headline": "小手机朋友圈评论、发动态以及转账与红包收发界面全面升级为对应聊天皮肤原生风格，彻底告别出戏的系统弹窗。",
+    "notes": "### 星语手帐 v11.6.1 更新内容\n- **朋友圈评论改为贴底原生输入栏**：评论和回复不再弹出系统输入框，改为贴合屏幕底部的评论栏；删除评论和右上角菜单也统一升级为贴底操作表。\n- **发表动态升级为全屏原生页**：发朋友圈、说说和帖子告别居中表单弹窗，改成沉浸式全屏发布页，支持九宫格配图预览、谁可以看和提醒谁看。\n- **转账与红包收发按 5 套皮肤统一高仿**：发转账、发红包、拆红包和确认收款全部按微信、QQ、iMessage、Instagram、LINE 各自风格与称呼切换，单聊和群拼手气红包均配备竖版拆包封面与领取明细页。",
     "publishedAt": "2027-01-02",
-    "apkName": "StarTale-v11.6.0.apk",
-    "sizeBytes": 3205546,
-    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.6.0/StarTale-v11.6.0.apk",
-    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.6.0"
+    "apkName": "StarTale-v11.6.1.apk",
+    "sizeBytes": 3213738,
+    "downloadUrl": "https://github.com/Mochen1021/startale-releases/releases/download/v11.6.1/StarTale-v11.6.1.apk",
+    "htmlUrl": "https://github.com/Mochen1021/startale-releases/releases/tag/v11.6.1"
 }
